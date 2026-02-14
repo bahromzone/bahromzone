@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">Bahromjon</h1>
+<h3 align="center">Backend & AI Focused Engineer</h3>
 
-<!--
-**bahromzone/bahromzone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+🚀 I design and build scalable backend systems.  
+🔐 Security-conscious developer with a system-thinking mindset.  
+🧠 Exploring AI, distributed systems, and performance optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚙️ Tech Stack
+
+- Python (Django, FastAPI)
+- Node.js (Express)
+- PostgreSQL
+- REST APIs
+- System Design
+- Git & CI/CD
+
+---
+
+## 🎯 Current Focus
+
+- AI-powered applications
+- Secure architecture
+- Clean code & performance
+- Real-world scalable systems
+
+---
+
+## 📌 Philosophy
+
+> I don’t just write code.  
+> I build systems that solve real problems.
+
+---
+
+## 📫 Contact
+
+- Email: dimaleks2525@gmail.com
