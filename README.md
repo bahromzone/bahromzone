@@ -15,7 +15,7 @@
 - PostgreSQL
 - System Design
 - Git & CI/CD
-- Telegramm Bot
+- Telegram Bot
 
 ---
 
