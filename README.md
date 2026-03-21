@@ -11,12 +11,11 @@
 
 ## ⚙️ Tech Stack
 
-- Python (Django, FastAPI)
-- Node.js (Express)
+- Python (FastAPI)
 - PostgreSQL
-- REST APIs
 - System Design
 - Git & CI/CD
+- Telegramm Bot
 
 ---
 
