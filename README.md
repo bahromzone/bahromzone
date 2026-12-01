@@ -1,4 +1,4 @@
-<h1 align="center">Bahromjon</h1>
+<h1 align="center">Baxromjon</h1>
 <h3 align="center">Backend & AI Focused Engineer</h3>
 
 ---
